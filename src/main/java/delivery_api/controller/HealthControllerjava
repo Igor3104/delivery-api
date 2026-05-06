@@ -1,0 +1,8 @@
+import java.util.*;
+ 
+public class Main {
+    public static void main(String[] args) {
+      Pokemon p1 = new Pokemon("Evee", 20);
+      Pokemon p2 = new Pokemon("Charmander", 15);
+      System.out.println(p1.attack());
+      System.out.println(p2.attack());
